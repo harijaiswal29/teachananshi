@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ananshi's Phonics</title>
+<meta name="claude:search" content="A Jolly Phonics style learning app for a young child: learn the 42 letter sounds in seven groups with actions, hear each pure sound spoken by a natural voice, trace letters, blend sounds into words, spell words with sound tiles, learn tricky words and read short sentences. Bright, colourful, big-button design for tablets and phones, with stars and a sticker book as rewards.">
+<meta name="theme-color" content="#1f6fc5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="home-btn" class="icon-btn" aria-label="Home" hidden>
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-6h3v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <h1 id="title">Ananshi's Phonics</h1>
+  <div id="stars" aria-label="Stars"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="m12 2.6 2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#ffd23f" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg><span id="star-count">0</span></div>
+</header>
+
+<main id="app" tabindex="-1">
+  <p class="loading">Getting the sounds ready…</p>
+</main>
+
+<div id="start" role="dialog" aria-modal="true" aria-labelledby="start-title">
+  <div class="start-card">
+    <div class="start-letters" aria-hidden="true"><span>s</span><span>a</span><span>t</span><span>i</span><span>p</span><span>n</span></div>
+    <h2 id="start-title">Hello, Ananshi!</h2>
+    <p>Let's learn our letter sounds.</p>
+    <button id="start-btn" class="big-btn">Let's play!</button>
+    <p class="small">Turn the sound up on your device.</p>
+  </div>
+</div>
+
+<div id="toast" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1976 @@
+{
+ "child": "Ananshi",
+ "groups": [
+  {
+   "n": 1,
+   "colour": "#e8473f",
+   "sounds": [
+    {
+     "id": "s",
+     "g": "s",
+     "action": "Weave your hand like a slithering snake",
+     "words": [
+      [
+       "sun",
+       "☀️"
+      ],
+      [
+       "snake",
+       "🐍"
+      ],
+      [
+       "sock",
+       "🧦"
+      ],
+      [
+       "six",
+       "6️⃣"
+      ]
+     ]
+    },
+    {
+     "id": "a",
+     "g": "a",
+     "action": "Wiggle your fingers up your arm like ants crawling",
+     "words": [
+      [
+       "ant",
+       "🐜"
+      ],
+      [
+       "apple",
+       "🍎"
+      ],
+      [
+       "alligator",
+       "🐊"
+      ],
+      [
+       "ambulance",
+       "🚑"
+      ]
+     ]
+    },
+    {
+     "id": "t",
+     "g": "t",
+     "action": "Turn your head from side to side, like watching tennis",
+     "words": [
+      [
+       "tent",
+       "⛺"
+      ],
+      [
+       "tiger",
+       "🐯"
+      ],
+      [
+       "ten",
+       "🔟"
+      ],
+      [
+       "tap",
+       "🚰"
+      ]
+     ]
+    },
+    {
+     "id": "i",
+     "g": "i",
+     "action": "Pretend to be a mouse, wiggling its whiskers",
+     "words": [
+      [
+       "insect",
+       "🐛"
+      ],
+      [
+       "ink",
+       "🖋️"
+      ],
+      [
+       "ill",
+       "🤒"
+      ],
+      [
+       "pig",
+       "🐷"
+      ]
+     ]
+    },
+    {
+     "id": "p",
+     "g": "p",
+     "action": "Pretend to blow out the candles on a cake",
+     "words": [
+      [
+       "pig",
+       "🐷"
+      ],
+      [
+       "pen",
+       "🖊️"
+      ],
+      [
+       "panda",
+       "🐼"
+      ],
+      [
+       "pizza",
+       "🍕"
+      ]
+     ]
+    },
+    {
+     "id": "n",
+     "g": "n",
+     "action": "Hold your arms out like the wings of a plane",
+     "words": [
+      [
+       "nest",
+       "🪺"
+      ],
+      [
+       "net",
+       "🥅"
+      ],
+      [
+       "nose",
+       "👃"
+      ],
+      [
+       "nut",
+       "🥜"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "colour": "#f28c28",
+   "sounds": [
+    {
+     "id": "k",
+     "g": "c k",
+     "action": "Raise your hands and click your fingers like castanets",
+     "words": [
+      [
+       "cat",
+       "🐱"
+      ],
+      [
+       "kite",
+       "🪁"
+      ],
+      [
+       "duck",
+       "🦆"
+      ],
+      [
+       "cake",
+       "🎂"
+      ]
+     ]
+    },
+    {
+     "id": "e",
+     "g": "e",
+     "action": "Pretend to crack an egg on the side of a pan",
+     "words": [
+      [
+       "egg",
+       "🥚"
+      ],
+      [
+       "elephant",
+       "🐘"
+      ],
+      [
+       "elf",
+       "🧝"
+      ],
+      [
+       "bed",
+       "🛏️"
+      ]
+     ]
+    },
+    {
+     "id": "h",
+     "g": "h",
+     "action": "Hold your hand in front of your mouth and pant, like you are out of breath",
+     "words": [
+      [
+       "hat",
+       "🎩"
+      ],
+      [
+       "hen",
+       "🐔"
+      ],
+      [
+       "horse",
+       "🐴"
+      ],
+      [
+       "house",
+       "🏠"
+      ]
+     ]
+    },
+    {
+     "id": "r",
+     "g": "r",
+     "action": "Pretend to be a puppy tugging a rag, and shake your head",
+     "words": [
+      [
+       "rabbit",
+       "🐰"
+      ],
+      [
+       "robot",
+       "🤖"
+      ],
+      [
+       "ring",
+       "💍"
+      ],
+      [
+       "rocket",
+       "🚀"
+      ]
+     ]
+    },
+    {
+     "id": "m",
+     "g": "m",
+     "action": "Rub your tummy, as if you can see yummy food",
+     "words": [
+      [
+       "map",
+       "🗺️"
+      ],
+      [
+       "moon",
+       "🌙"
+      ],
+      [
+       "mouse",
+       "🐭"
+      ],
+      [
+       "monkey",
+       "🐒"
+      ]
+     ]
+    },
+    {
+     "id": "d",
+     "g": "d",
+     "action": "Beat your hands up and down, like playing a drum",
+     "words": [
+      [
+       "dog",
+       "🐶"
+      ],
+      [
+       "drum",
+       "🥁"
+      ],
+      [
+       "dinosaur",
+       "🦕"
+      ],
+      [
+       "doll",
+       "🪆"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "colour": "#e7b416",
+   "sounds": [
+    {
+     "id": "g",
+     "g": "g",
+     "action": "Spiral your hand down, like water going down a drain",
+     "words": [
+      [
+       "goat",
+       "🐐"
+      ],
+      [
+       "gift",
+       "🎁"
+      ],
+      [
+       "grapes",
+       "🍇"
+      ],
+      [
+       "gorilla",
+       "🦍"
+      ]
+     ]
+    },
+    {
+     "id": "o",
+     "g": "o",
+     "action": "Pretend to switch a light on and off",
+     "words": [
+      [
+       "octopus",
+       "🐙"
+      ],
+      [
+       "orange",
+       "🍊"
+      ],
+      [
+       "olive",
+       "🫒"
+      ],
+      [
+       "box",
+       "📦"
+      ]
+     ]
+    },
+    {
+     "id": "u",
+     "g": "u",
+     "action": "Pretend to put up an umbrella",
+     "words": [
+      [
+       "umbrella",
+       "☂️"
+      ],
+      [
+       "up",
+       "⬆️"
+      ],
+      [
+       "bus",
+       "🚌"
+      ],
+      [
+       "drum",
+       "🥁"
+      ]
+     ]
+    },
+    {
+     "id": "l",
+     "g": "l",
+     "action": "Pretend to lick a lollipop",
+     "words": [
+      [
+       "lollipop",
+       "🍭"
+      ],
+      [
+       "lion",
+       "🦁"
+      ],
+      [
+       "leg",
+       "🦵"
+      ],
+      [
+       "leaf",
+       "🍃"
+      ]
+     ]
+    },
+    {
+     "id": "f",
+     "g": "f",
+     "action": "Let your hands slowly come together, like a fish letting out its air",
+     "words": [
+      [
+       "fish",
+       "🐟"
+      ],
+      [
+       "frog",
+       "🐸"
+      ],
+      [
+       "fox",
+       "🦊"
+      ],
+      [
+       "flag",
+       "🚩"
+      ]
+     ]
+    },
+    {
+     "id": "b",
+     "g": "b",
+     "action": "Pretend to hit a ball with a bat",
+     "words": [
+      [
+       "bat",
+       "🦇"
+      ],
+      [
+       "ball",
+       "⚽"
+      ],
+      [
+       "bee",
+       "🐝"
+      ],
+      [
+       "banana",
+       "🍌"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "colour": "#3fae49",
+   "sounds": [
+    {
+     "id": "ai",
+     "g": "ai",
+     "action": "Cup your hand behind your ear, as if you cannot hear",
+     "words": [
+      [
+       "rain",
+       "🌧️"
+      ],
+      [
+       "snail",
+       "🐌"
+      ],
+      [
+       "train",
+       "🚂"
+      ],
+      [
+       "nail",
+       "💅"
+      ]
+     ]
+    },
+    {
+     "id": "j",
+     "g": "j",
+     "action": "Wobble like a jelly on a plate",
+     "words": [
+      [
+       "juice",
+       "🧃"
+      ],
+      [
+       "jeans",
+       "👖"
+      ],
+      [
+       "jet",
+       "✈️"
+      ],
+      [
+       "jigsaw",
+       "🧩"
+      ]
+     ]
+    },
+    {
+     "id": "oa",
+     "g": "oa",
+     "action": "Put your hand over your mouth, as if you made a mistake",
+     "words": [
+      [
+       "goat",
+       "🐐"
+      ],
+      [
+       "boat",
+       "⛵"
+      ],
+      [
+       "coat",
+       "🧥"
+      ],
+      [
+       "soap",
+       "🧼"
+      ]
+     ]
+    },
+    {
+     "id": "ie",
+     "g": "ie",
+     "action": "Stand up straight and salute",
+     "words": [
+      [
+       "pie",
+       "🥧"
+      ],
+      [
+       "tie",
+       "👔"
+      ],
+      [
+       "fries",
+       "🍟"
+      ]
+     ]
+    },
+    {
+     "id": "ee",
+     "g": "ee",
+     "action": "Put your hands on your head like donkey ears",
+     "words": [
+      [
+       "bee",
+       "🐝"
+      ],
+      [
+       "tree",
+       "🌳"
+      ],
+      [
+       "sheep",
+       "🐑"
+      ],
+      [
+       "feet",
+       "🦶"
+      ]
+     ]
+    },
+    {
+     "id": "or",
+     "g": "or",
+     "action": "Now flop your donkey ears down",
+     "words": [
+      [
+       "fork",
+       "🍴"
+      ],
+      [
+       "horse",
+       "🐴"
+      ],
+      [
+       "corn",
+       "🌽"
+      ],
+      [
+       "torch",
+       "🔦"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "colour": "#1f9bd1",
+   "sounds": [
+    {
+     "id": "z",
+     "g": "z",
+     "action": "Hold your arms out and fly like a buzzing bee",
+     "words": [
+      [
+       "zebra",
+       "🦓"
+      ],
+      [
+       "zero",
+       "0️⃣"
+      ],
+      [
+       "zip",
+       "🤐"
+      ]
+     ]
+    },
+    {
+     "id": "w",
+     "g": "w",
+     "action": "Blow on to your open hand, like the wind",
+     "words": [
+      [
+       "web",
+       "🕸️"
+      ],
+      [
+       "worm",
+       "🪱"
+      ],
+      [
+       "watch",
+       "⌚"
+      ],
+      [
+       "window",
+       "🪟"
+      ]
+     ]
+    },
+    {
+     "id": "ng",
+     "g": "ng",
+     "action": "Pretend to be a strong weightlifter, lifting a heavy bar",
+     "words": [
+      [
+       "ring",
+       "💍"
+      ],
+      [
+       "king",
+       "🤴"
+      ],
+      [
+       "string",
+       "🧵"
+      ],
+      [
+       "ping pong",
+       "🏓"
+      ]
+     ]
+    },
+    {
+     "id": "v",
+     "g": "v",
+     "action": "Hold a pretend steering wheel and drive a van",
+     "words": [
+      [
+       "van",
+       "🚐"
+      ],
+      [
+       "violin",
+       "🎻"
+      ],
+      [
+       "volcano",
+       "🌋"
+      ],
+      [
+       "vest",
+       "🦺"
+      ]
+     ]
+    },
+    {
+     "id": "oo",
+     "g": "oo",
+     "long": true,
+     "action": "Move your head forward and back like a cuckoo clock. This is the long oo, like in moon",
+     "words": [
+      [
+       "moon",
+       "🌙"
+      ],
+      [
+       "spoon",
+       "🥄"
+      ],
+      [
+       "boot",
+       "👢"
+      ],
+      [
+       "broom",
+       "🧹"
+      ]
+     ]
+    },
+    {
+     "id": "oo2",
+     "g": "oo",
+     "short": true,
+     "action": "This is the little oo, short and quick, like in book",
+     "words": [
+      [
+       "book",
+       "📖"
+      ],
+      [
+       "foot",
+       "🦶"
+      ],
+      [
+       "hook",
+       "🪝"
+      ],
+      [
+       "wood",
+       "🪵"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "colour": "#6a5acd",
+   "sounds": [
+    {
+     "id": "y",
+     "g": "y",
+     "action": "Pretend to eat a yummy yoghurt with a spoon",
+     "words": [
+      [
+       "yo-yo",
+       "🪀"
+      ],
+      [
+       "yarn",
+       "🧶"
+      ],
+      [
+       "yellow",
+       "💛"
+      ]
+     ]
+    },
+    {
+     "id": "x",
+     "g": "x",
+     "action": "Pretend to take an x-ray picture with a camera",
+     "words": [
+      [
+       "fox",
+       "🦊"
+      ],
+      [
+       "box",
+       "📦"
+      ],
+      [
+       "six",
+       "6️⃣"
+      ],
+      [
+       "taxi",
+       "🚕"
+      ]
+     ]
+    },
+    {
+     "id": "ch",
+     "g": "ch",
+     "action": "Move your arms at your sides like a train",
+     "words": [
+      [
+       "chick",
+       "🐤"
+      ],
+      [
+       "cheese",
+       "🧀"
+      ],
+      [
+       "chair",
+       "🪑"
+      ],
+      [
+       "cherries",
+       "🍒"
+      ]
+     ]
+    },
+    {
+     "id": "sh",
+     "g": "sh",
+     "action": "Put your finger on your lips, as if a baby is sleeping",
+     "words": [
+      [
+       "ship",
+       "🚢"
+      ],
+      [
+       "shell",
+       "🐚"
+      ],
+      [
+       "shark",
+       "🦈"
+      ],
+      [
+       "fish",
+       "🐟"
+      ]
+     ]
+    },
+    {
+     "id": "dh",
+     "g": "th",
+     "voiced": true,
+     "action": "Poke your tongue out a little and use your voice, like in this",
+     "words": [
+      [
+       "this",
+       "👉"
+      ],
+      [
+       "feather",
+       "🪶"
+      ],
+      [
+       "mother",
+       "👩"
+      ]
+     ]
+    },
+    {
+     "id": "th",
+     "g": "th",
+     "action": "Poke your tongue out a little and blow gently, like in thumb",
+     "words": [
+      [
+       "thumb",
+       "👍"
+      ],
+      [
+       "three",
+       "3️⃣"
+      ],
+      [
+       "teeth",
+       "🦷"
+      ],
+      [
+       "moth",
+       "🦋"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "colour": "#d0408a",
+   "sounds": [
+    {
+     "id": "qu",
+     "g": "qu",
+     "action": "Make a duck's beak with your hands",
+     "words": [
+      [
+       "queen",
+       "👸"
+      ],
+      [
+       "quack",
+       "🦆"
+      ],
+      [
+       "question",
+       "❓"
+      ],
+      [
+       "quiet",
+       "🤫"
+      ]
+     ]
+    },
+    {
+     "id": "ou",
+     "g": "ou",
+     "action": "Pretend your finger is a needle and you pricked your thumb",
+     "words": [
+      [
+       "house",
+       "🏠"
+      ],
+      [
+       "mouse",
+       "🐭"
+      ],
+      [
+       "cloud",
+       "☁️"
+      ],
+      [
+       "mouth",
+       "👄"
+      ]
+     ]
+    },
+    {
+     "id": "oi",
+     "g": "oi",
+     "action": "Cup your hands around your mouth and call to a passing ship",
+     "words": [
+      [
+       "coin",
+       "🪙"
+      ],
+      [
+       "oil",
+       "🛢️"
+      ],
+      [
+       "toilet",
+       "🚽"
+      ],
+      [
+       "point",
+       "👉"
+      ]
+     ]
+    },
+    {
+     "id": "ue",
+     "g": "ue",
+     "action": "Point to the people around you, like saying you, you, you",
+     "words": [
+      [
+       "statue",
+       "🗽"
+      ],
+      [
+       "rescue",
+       "🚒"
+      ],
+      [
+       "Tuesday",
+       "📅"
+      ]
+     ]
+    },
+    {
+     "id": "er",
+     "g": "er",
+     "action": "Roll your hands over each other like a mixer",
+     "words": [
+      [
+       "her",
+       "👩"
+      ],
+      [
+       "fern",
+       "🌿"
+      ],
+      [
+       "hammer",
+       "🔨"
+      ],
+      [
+       "ladder",
+       "🪜"
+      ]
+     ]
+    },
+    {
+     "id": "ar",
+     "g": "ar",
+     "action": "Open your mouth wide and flap your arms like a seal",
+     "words": [
+      [
+       "car",
+       "🚗"
+      ],
+      [
+       "star",
+       "⭐"
+      ],
+      [
+       "farm",
+       "🚜"
+      ],
+      [
+       "arm",
+       "💪"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "blend": {
+  "1": [
+   "s.a.t",
+   "p.a.t",
+   "t.a.p",
+   "n.a.p",
+   "p.a.n",
+   "p.i.n",
+   "t.i.n",
+   "s.i.t",
+   "t.i.p",
+   "a.n.t",
+   "s.i.p",
+   "s.n.a.p",
+   "s.p.i.n",
+   "p.i.t",
+   "n.i.p",
+   "s.p.i.t"
+  ],
+  "2": [
+   "c.a.t",
+   "c.a.p",
+   "k.i.t",
+   "k.i.d",
+   "p.e.t",
+   "n.e.t",
+   "t.e.n",
+   "h.e.n",
+   "h.a.t",
+   "h.i.t",
+   "r.a.t",
+   "r.e.d",
+   "m.a.n",
+   "m.a.p",
+   "d.a.d",
+   "d.i.p",
+   "s.a.ck",
+   "n.e.ck",
+   "d.e.s.k",
+   "t.e.n.t",
+   "n.e.s.t",
+   "c.r.a.b",
+   "d.r.i.p",
+   "s.t.e.p"
+  ],
+  "3": [
+   "d.o.g",
+   "l.o.g",
+   "p.i.g",
+   "b.i.g",
+   "b.a.g",
+   "b.u.s",
+   "c.u.p",
+   "s.u.n",
+   "r.u.n",
+   "h.u.g",
+   "m.u.g",
+   "n.u.t",
+   "l.e.g",
+   "f.a.n",
+   "f.r.o.g",
+   "f.l.a.g",
+   "b.e.d",
+   "g.i.f.t",
+   "d.r.u.m",
+   "c.l.u.b",
+   "s.o.f.t",
+   "b.e.ll",
+   "d.o.ll",
+   "c.u.ff"
+  ],
+  "4": [
+   "r.ai.n",
+   "t.ai.l",
+   "n.ai.l",
+   "s.n.ai.l",
+   "p.ai.n.t",
+   "j.a.m",
+   "j.e.t",
+   "j.u.g",
+   "g.oa.t",
+   "b.oa.t",
+   "c.oa.t",
+   "r.oa.d",
+   "t.oa.s.t",
+   "s.oa.p",
+   "p.ie",
+   "t.ie",
+   "b.ee",
+   "s.ee",
+   "f.ee.t",
+   "s.ee.d",
+   "t.r.ee",
+   "f.or.k",
+   "c.or.n",
+   "h.or.n",
+   "s.t.or.m"
+  ],
+  "5": [
+   "z.i.p",
+   "b.u.zz",
+   "w.e.t",
+   "w.e.b",
+   "w.i.g",
+   "r.i.ng",
+   "s.i.ng",
+   "k.i.ng",
+   "l.o.ng",
+   "s.o.ng",
+   "v.a.n",
+   "v.e.t",
+   "v.e.s.t",
+   "m.oo.n",
+   "s.p.oo.n",
+   "f.oo.d",
+   "r.oo.f",
+   "b.oo.t",
+   "b.oo=oo2.k",
+   "l.oo=oo2.k",
+   "c.oo=oo2.k",
+   "f.oo=oo2.t",
+   "g.oo=oo2.d",
+   "w.oo=oo2.d"
+  ],
+  "6": [
+   "y.e.s",
+   "y.e.ll",
+   "b.o.x",
+   "f.o.x",
+   "s.i.x",
+   "m.i.x",
+   "ch.i.p",
+   "ch.o.p",
+   "r.i.ch",
+   "m.u.ch",
+   "ch.i.n",
+   "ch.i.ck",
+   "sh.i.p",
+   "sh.o.p",
+   "f.i.sh",
+   "d.i.sh",
+   "sh.e.ll",
+   "th=dh.e.n",
+   "th=dh.a.t",
+   "th=dh.i.s",
+   "th.i.n",
+   "th.i.ck",
+   "m.o.th",
+   "t.ee.th"
+  ],
+  "7": [
+   "qu.i.z",
+   "qu.a.ck",
+   "qu.ee.n",
+   "qu.i.ck",
+   "ou.t",
+   "l.ou.d",
+   "sh.ou.t",
+   "c.l.ou.d",
+   "m.ou.th",
+   "c.oi.n",
+   "oi.l",
+   "s.oi.l",
+   "b.oi.l",
+   "f.er.n",
+   "t.er.m",
+   "h.er",
+   "c.ar",
+   "s.t.ar",
+   "p.ar.k",
+   "f.ar.m",
+   "d.ar.k",
+   "sh.ar.k",
+   "ar.m",
+   "j.ar"
+  ]
+ },
+ "pictures": {
+  "sat": "🪑",
+  "tap": "🚰",
+  "nap": "😴",
+  "pan": "🍳",
+  "pin": "📌",
+  "tin": "🥫",
+  "sit": "🪑",
+  "tip": "👆",
+  "ant": "🐜",
+  "sip": "🧃",
+  "snap": "📸",
+  "spin": "🌀",
+  "pit": "🕳️",
+  "cat": "🐱",
+  "cap": "🧢",
+  "kid": "🧒",
+  "pet": "🐕",
+  "net": "🥅",
+  "ten": "🔟",
+  "hen": "🐔",
+  "hat": "🎩",
+  "rat": "🐀",
+  "red": "🔴",
+  "man": "👨",
+  "map": "🗺️",
+  "dad": "👨",
+  "sack": "🛍️",
+  "neck": "🦒",
+  "desk": "🖥️",
+  "tent": "⛺",
+  "nest": "🪺",
+  "crab": "🦀",
+  "drip": "💧",
+  "step": "🪜",
+  "dog": "🐶",
+  "log": "🪵",
+  "pig": "🐷",
+  "big": "🐘",
+  "bag": "👜",
+  "bus": "🚌",
+  "cup": "🥤",
+  "sun": "☀️",
+  "run": "🏃",
+  "hug": "🤗",
+  "mug": "☕",
+  "nut": "🥜",
+  "leg": "🦵",
+  "fan": "🪭",
+  "frog": "🐸",
+  "flag": "🚩",
+  "bed": "🛏️",
+  "gift": "🎁",
+  "drum": "🥁",
+  "bell": "🔔",
+  "doll": "🪆",
+  "rain": "🌧️",
+  "tail": "🐕",
+  "nail": "💅",
+  "snail": "🐌",
+  "paint": "🎨",
+  "jam": "🍯",
+  "jet": "✈️",
+  "jug": "🫖",
+  "goat": "🐐",
+  "boat": "⛵",
+  "coat": "🧥",
+  "road": "🛣️",
+  "toast": "🍞",
+  "soap": "🧼",
+  "pie": "🥧",
+  "tie": "👔",
+  "bee": "🐝",
+  "feet": "🦶",
+  "seed": "🌱",
+  "tree": "🌳",
+  "fork": "🍴",
+  "corn": "🌽",
+  "horn": "📯",
+  "storm": "⛈️",
+  "zip": "🤐",
+  "buzz": "🐝",
+  "wet": "💦",
+  "web": "🕸️",
+  "ring": "💍",
+  "sing": "🎤",
+  "king": "🤴",
+  "song": "🎵",
+  "van": "🚐",
+  "vet": "🧑‍⚕️",
+  "vest": "🦺",
+  "moon": "🌙",
+  "spoon": "🥄",
+  "food": "🍲",
+  "roof": "🏠",
+  "boot": "👢",
+  "book": "📖",
+  "look": "👀",
+  "cook": "🧑‍🍳",
+  "foot": "🦶",
+  "good": "👍",
+  "wood": "🪵",
+  "yes": "✅",
+  "yell": "📣",
+  "box": "📦",
+  "fox": "🦊",
+  "six": "6️⃣",
+  "mix": "🥣",
+  "chip": "🍟",
+  "chop": "🪓",
+  "chin": "🧔",
+  "chick": "🐤",
+  "ship": "🚢",
+  "shop": "🏪",
+  "fish": "🐟",
+  "dish": "🍽️",
+  "shell": "🐚",
+  "thin": "🥢",
+  "moth": "🦋",
+  "teeth": "🦷",
+  "quiz": "❓",
+  "quack": "🦆",
+  "queen": "👸",
+  "out": "🚪",
+  "loud": "📢",
+  "shout": "📣",
+  "cloud": "☁️",
+  "mouth": "👄",
+  "coin": "🪙",
+  "oil": "🛢️",
+  "soil": "🪴",
+  "boil": "♨️",
+  "fern": "🌿",
+  "car": "🚗",
+  "star": "⭐",
+  "park": "🛝",
+  "farm": "🚜",
+  "dark": "🌑",
+  "shark": "🦈",
+  "arm": "💪",
+  "jar": "🫙"
+ },
+ "tricky": [
+  [
+   "I",
+   "the",
+   "he",
+   "she",
+   "me",
+   "we",
+   "be",
+   "was",
+   "to",
+   "do",
+   "are",
+   "all"
+  ],
+  [
+   "you",
+   "your",
+   "come",
+   "some",
+   "said",
+   "here",
+   "there",
+   "they",
+   "go",
+   "no",
+   "so",
+   "my"
+  ],
+  [
+   "one",
+   "by",
+   "only",
+   "old",
+   "like",
+   "have",
+   "live",
+   "give",
+   "little",
+   "down",
+   "what",
+   "when"
+  ],
+  [
+   "why",
+   "where",
+   "who",
+   "which",
+   "any",
+   "many",
+   "more",
+   "before",
+   "other",
+   "were",
+   "because",
+   "want"
+  ],
+  [
+   "saw",
+   "put",
+   "could",
+   "should",
+   "would",
+   "right",
+   "two",
+   "four",
+   "goes",
+   "does",
+   "made",
+   "their"
+  ],
+  [
+   "once",
+   "upon",
+   "always",
+   "also",
+   "of",
+   "eight",
+   "love",
+   "cover",
+   "after",
+   "every",
+   "mother",
+   "father"
+  ]
+ ],
+ "sentences": [
+  {
+   "g": 1,
+   "t": "a pin in a tin"
+  },
+  {
+   "g": 1,
+   "t": "tap it, tap it"
+  },
+  {
+   "g": 2,
+   "t": "a red hen in a pen"
+  },
+  {
+   "g": 2,
+   "t": "a cat in a hat"
+  },
+  {
+   "g": 2,
+   "t": "dad can mend the desk"
+  },
+  {
+   "g": 3,
+   "t": "the dog is on the bed"
+  },
+  {
+   "g": 3,
+   "t": "I can run in the sun"
+  },
+  {
+   "g": 3,
+   "t": "a big bug on a rug"
+  },
+  {
+   "g": 4,
+   "t": "a goat in a boat"
+  },
+  {
+   "g": 4,
+   "t": "I see a bee in the tree"
+  },
+  {
+   "g": 4,
+   "t": "the snail is in the rain"
+  },
+  {
+   "g": 5,
+   "t": "look at the moon"
+  },
+  {
+   "g": 5,
+   "t": "the king can sing a song"
+  },
+  {
+   "g": 5,
+   "t": "the vet has a red van"
+  },
+  {
+   "g": 6,
+   "t": "a fox in a box"
+  },
+  {
+   "g": 6,
+   "t": "a fish in a dish"
+  },
+  {
+   "g": 6,
+   "t": "this ship is big"
+  },
+  {
+   "g": 7,
+   "t": "the queen has a gold coin"
+  },
+  {
+   "g": 7,
+   "t": "a shark in the dark"
+  },
+  {
+   "g": 7,
+   "t": "a loud shout in the park"
+  }
+ ],
+ "alt": [
+  {
+   "sound": "ai",
+   "spellings": [
+    {
+     "sp": "ai",
+     "words": [
+      [
+       "r[ai]n",
+       "🌧️"
+      ],
+      [
+       "sn[ai]l",
+       "🐌"
+      ],
+      [
+       "tr[ai]n",
+       "🚂"
+      ]
+     ]
+    },
+    {
+     "sp": "ay",
+     "words": [
+      [
+       "pl[ay]",
+       "🧸"
+      ],
+      [
+       "h[ay]",
+       "🌾"
+      ],
+      [
+       "tr[ay]",
+       "🍽️"
+      ]
+     ]
+    },
+    {
+     "sp": "a_e",
+     "words": [
+      [
+       "c[a]k[e]",
+       "🎂"
+      ],
+      [
+       "sn[a]k[e]",
+       "🐍"
+      ],
+      [
+       "g[a]t[e]",
+       "🚧"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "ee",
+   "spellings": [
+    {
+     "sp": "ee",
+     "words": [
+      [
+       "tr[ee]",
+       "🌳"
+      ],
+      [
+       "b[ee]",
+       "🐝"
+      ],
+      [
+       "sh[ee]p",
+       "🐑"
+      ]
+     ]
+    },
+    {
+     "sp": "ea",
+     "words": [
+      [
+       "s[ea]",
+       "🌊"
+      ],
+      [
+       "l[ea]f",
+       "🍃"
+      ],
+      [
+       "t[ea]",
+       "🍵"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "ie",
+   "spellings": [
+    {
+     "sp": "ie",
+     "words": [
+      [
+       "p[ie]",
+       "🥧"
+      ],
+      [
+       "t[ie]",
+       "👔"
+      ]
+     ]
+    },
+    {
+     "sp": "igh",
+     "words": [
+      [
+       "l[igh]t",
+       "💡"
+      ],
+      [
+       "n[igh]t",
+       "🌃"
+      ]
+     ]
+    },
+    {
+     "sp": "y",
+     "words": [
+      [
+       "fl[y]",
+       "🪰"
+      ],
+      [
+       "cr[y]",
+       "😢"
+      ],
+      [
+       "sk[y]",
+       "🌌"
+      ]
+     ]
+    },
+    {
+     "sp": "i_e",
+     "words": [
+      [
+       "k[i]t[e]",
+       "🪁"
+      ],
+      [
+       "b[i]k[e]",
+       "🚲"
+      ],
+      [
+       "f[i]v[e]",
+       "5️⃣"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "oa",
+   "spellings": [
+    {
+     "sp": "oa",
+     "words": [
+      [
+       "b[oa]t",
+       "⛵"
+      ],
+      [
+       "g[oa]t",
+       "🐐"
+      ],
+      [
+       "c[oa]t",
+       "🧥"
+      ]
+     ]
+    },
+    {
+     "sp": "ow",
+     "words": [
+      [
+       "sn[ow]",
+       "❄️"
+      ],
+      [
+       "b[ow]",
+       "🎀"
+      ],
+      [
+       "wind[ow]",
+       "🪟"
+      ]
+     ]
+    },
+    {
+     "sp": "o_e",
+     "words": [
+      [
+       "b[o]n[e]",
+       "🦴"
+      ],
+      [
+       "r[o]s[e]",
+       "🌹"
+      ],
+      [
+       "h[o]m[e]",
+       "🏡"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "ue",
+   "spellings": [
+    {
+     "sp": "ue",
+     "words": [
+      [
+       "stat[ue]",
+       "🗽"
+      ],
+      [
+       "resc[ue]",
+       "🚒"
+      ]
+     ]
+    },
+    {
+     "sp": "ew",
+     "words": [
+      [
+       "n[ew]",
+       "🆕"
+      ],
+      [
+       "f[ew]",
+       "🤏"
+      ]
+     ]
+    },
+    {
+     "sp": "u_e",
+     "words": [
+      [
+       "c[u]b[e]",
+       "🧊"
+      ],
+      [
+       "t[u]b[e]",
+       "🧪"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "or",
+   "spellings": [
+    {
+     "sp": "or",
+     "words": [
+      [
+       "f[or]k",
+       "🍴"
+      ],
+      [
+       "c[or]n",
+       "🌽"
+      ]
+     ]
+    },
+    {
+     "sp": "al",
+     "words": [
+      [
+       "b[al]l",
+       "⚽"
+      ],
+      [
+       "w[al]k",
+       "🚶"
+      ]
+     ]
+    },
+    {
+     "sp": "au",
+     "words": [
+      [
+       "s[au]ce",
+       "🥫"
+      ],
+      [
+       "[Au]gust",
+       "📅"
+      ]
+     ]
+    },
+    {
+     "sp": "aw",
+     "words": [
+      [
+       "s[aw]",
+       "🪚"
+      ],
+      [
+       "p[aw]",
+       "🐾"
+      ],
+      [
+       "str[aw]",
+       "🥤"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "er",
+   "spellings": [
+    {
+     "sp": "er",
+     "words": [
+      [
+       "h[er]",
+       "👩"
+      ],
+      [
+       "f[er]n",
+       "🌿"
+      ]
+     ]
+    },
+    {
+     "sp": "ir",
+     "words": [
+      [
+       "b[ir]d",
+       "🐦"
+      ],
+      [
+       "g[ir]l",
+       "👧"
+      ],
+      [
+       "sh[ir]t",
+       "👕"
+      ]
+     ]
+    },
+    {
+     "sp": "ur",
+     "words": [
+      [
+       "n[ur]se",
+       "🧑‍⚕️"
+      ],
+      [
+       "p[ur]se",
+       "👛"
+      ],
+      [
+       "t[ur]tle",
+       "🐢"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "ou",
+   "spellings": [
+    {
+     "sp": "ou",
+     "words": [
+      [
+       "h[ou]se",
+       "🏠"
+      ],
+      [
+       "cl[ou]d",
+       "☁️"
+      ],
+      [
+       "m[ou]se",
+       "🐭"
+      ]
+     ]
+    },
+    {
+     "sp": "ow",
+     "words": [
+      [
+       "c[ow]",
+       "🐄"
+      ],
+      [
+       "[ow]l",
+       "🦉"
+      ],
+      [
+       "cr[ow]n",
+       "👑"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "oi",
+   "spellings": [
+    {
+     "sp": "oi",
+     "words": [
+      [
+       "c[oi]n",
+       "🪙"
+      ],
+      [
+       "[oi]l",
+       "🛢️"
+      ]
+     ]
+    },
+    {
+     "sp": "oy",
+     "words": [
+      [
+       "b[oy]",
+       "👦"
+      ],
+      [
+       "t[oy]",
+       "🧸"
+      ],
+      [
+       "[oy]ster",
+       "🦪"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sound": "k",
+   "spellings": [
+    {
+     "sp": "c",
+     "words": [
+      [
+       "[c]at",
+       "🐱"
+      ],
+      [
+       "[c]up",
+       "🥤"
+      ]
+     ]
+    },
+    {
+     "sp": "k",
+     "words": [
+      [
+       "[k]ite",
+       "🪁"
+      ],
+      [
+       "[k]ing",
+       "🤴"
+      ]
+     ]
+    },
+    {
+     "sp": "ck",
+     "words": [
+      [
+       "du[ck]",
+       "🦆"
+      ],
+      [
+       "so[ck]",
+       "🧦"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
